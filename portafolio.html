@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora las categorías de diseño de Drawniko: identidad visual, sitios web, ilustración, impresión, marketing y diseño 3D.">
+    <title>Portafolio de Diseño | Categorías de Drawniko – Nicolás Muñoz</title>
+    <link rel="stylesheet" href="portafolio.css">
+    <link rel="shortcut icon" href="/assets/Sello Nicolás (PNG).png" type="image/x-icon">
+    <link rel="canonical" href="https://www.drawniko.cl/portafolio.html" />
+    <meta name="keywords" content="portafolio diseño gráfico, branding, ilustración, diseño web, diseño 3D, Drawniko, Nicolás Muñoz, diseñador gráfico INACAP, identidad visual, diseño marketing">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Portafolio de Drawniko",
+  "url": "https://www.drawniko.cl/portafolio.html",
+  "description": "Categorías de diseño gráfico profesional desarrolladas por Nicolás Muñoz (Drawniko), incluyendo branding, ilustración y diseño web."
+}
+</script>
+</head>
+<!-- Menú -->
+<div class="header-container">
+    <h1 class="header-title">DRAWNIKO</h1>
+    <img class="presentation-logo" src="/assets/Sello Nicolás (PNG).png" alt="Logo personal">
+    
+    <nav class="menu">
+        <menu class="menu_contenido">
+            <ul class="ul_menu">
+                 <a class="header__menú__link" href="index.html"><input class="btn" id="btn-inicio" type="button" value="INICIO"></input></a>
+                <a class="header__menú__link" href="historia.html"><input class="btn" id="btn-historia" type="button" value="HISTORIA"></input></a>
+                <a class="header__menú__link" href="portafolio.html"><input class="btn active" id="btn-categorías" type="button" value="CATEGORÍAS"></input></a>
+                <a class="header__menú__link" href="contacto.html"><input class="btn" id="btn-contacto" type="button" value="CONTACTO"></input></a>
+            </ul  class="ul_menu">
+        </menu>
+    </nav>
+</div>
+
+<body>
+  
+    <span class="section-subtitulo"><h1><tittle class="Título_portafolio">EXPLORA MIS CATEGORÍAS</tittle></h1></span>
+<h2 class="Subtítulo_contenido"></h2>
+
+<section class="categorías-grid">
+  <article class="categoría-item">
+    <img class="imagen_icon" src="/img/icons/Identidad_grafica.png" alt="icono_Grafíca">
+    <h2 class="titulo_categoría">1. Logo e Identidad</h2>
+    <a href="#"><button class="btn_Ver"><strong>Ver</strong></button></a>
+    <ul class="menú_vertical">
+      <li><a href="logos.html">Diseño de Logos</a></li>
+      <li><a href="tarjetas.html">Tarjetas de Presentación y Papelería</a></li>
+    </ul>
+  </article>
+
+  <article class="categoría-item">
+    <img class="imagen_icon" src="/img/icons/sitio-web.png" alt="icono_web">
+    <h2 class="titulo_categoría">2. Diseño de aplicaciones y sitios web</h2>
+    <a href="#"><button class="btn_Ver"><strong>Ver</strong></button></a>
+    <ul class="menú_vertical">
+      <li><a href="web.html">Diseño web</a></li>
+      <li><a href="app.html">Diseño de apps</a></li>
+    </ul>
+  </article>
+
+    <article class="categoría-item">
+    <img class="imagen_icon" src="/img/icons/herramienta-de-escritura.png" alt="icono_dibujar">
+    <h2 class="titulo_categoría">3. Arte e Ilustraciones</h2>
+    <a href="#"><button class="btn_Ver"><strong>Ver</strong></button></a>
+    <ul class="menú_vertical">
+      <li><a href="ilustraciones.html">Ilustraciones</a></li>
+    </ul>
+  </article>
+
+  <article class="categoría-item">
+    <img class="imagen_icon" src="/img/icons/Imprenta.png" alt="icono_imprenta">
+    <h2 class="titulo_categoría">4. Diseño de Impresión</h2>
+    <a href="#"><button class="btn_Ver"><strong>Ver</strong></button></a>
+    <ul class="menú_vertical">
+      <li><a href="flyers.html">Diseño de Flyers</a></li>
+      <li><a href="folletos.html">Diseño de Folletos</a></li>
+      <li><a href="pendones.html">Diseño de Pendones</a></li>
+    </ul>
+  </article>
+
+    <article class="categoría-item">
+    <img class="imagen_icon" src="/img/icons/Marketing.png" alt="icono_Marketing">
+    <h2 class="titulo_categoría">5. Marketing</h2>
+    <a href="#"><button class="btn_Ver"><strong>Ver</strong></button></a>
+    <ul class="menú_vertical">
+      <li><a href="identidadvisual.html">Identidad visual</a></li>
+      <li><a href="marketing.html">Diseño para Marketing</a></li>
+    </ul>
+  </article>
+
+  <article class="categoría-item">
+    <img class="imagen_icon" src="/img/icons/impresion 3D.png" alt="icon_3D">
+    <h2 class="titulo_categoría">6. 3D</h2>
+    <a href="#"><button class="btn_Ver"><strong>Ver</strong></button></a>
+    <ul class="menú_vertical">
+      <li><a href="tresd.html">Impresión 3D</a></li>
+    </ul>
+  </article>
+
+</section>
+
+        <div class="Contenido_central_volver_arriba">
+            <button class="btn_volver_arriba" id="volver-arriba">Volver arriba</button>
+        </div>
+                    
+            <!-- Tu código Javascript -->
+<script>
+    const botonVolver = document.getElementById('volver-arriba');
+
+    botonVolver.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    const nombreInput = document.querySelector('input[name="nombre"]');
+    const form = document.querySelector('form');
+
+    form.addEventListener('submit', (event) => {
+        const nombre = nombreInput.value.trim();
+
+        if (nombre === '') {
+            alert('El campo Nombre no debe estar vacío.');
+            event.preventDefault();
+        } else if (nombre.length > 50) {
+            alert('El campo Nombre no debe tener más de 50 caracteres.');
+            event.preventDefault();
+        } else {
+            // Enviar el correo electrónico
+            emailjs.sendForm('service_id', 'template_id', form, 'user_id')
+                .then((response) => {
+                    console.log('SUCCESS!', response.status, response.text);
+                    alert('¡Mensaje enviado correctamente!');
+                    form.reset();
+                })
+                .catch((error) => {
+                    console.log('FAILED...', error);
+                    alert('Error al enviar el mensaje. Por favor, inténtelo de nuevo más tarde.');
+                });
+        }
+    });
+</script>
+
+<div class="Contenido_de_lado_Contacto">
+
+                <div class="presentacion__contenedor">
+                    <img class="presentacion__foto" src="/img/Mi foto.jpeg" alt="Foto de perfil">
+                </div>
+
+  <div class="Contacto">
+    <h1><strong class="Título-CONTACTO">CONTACTO</strong></h1>
+    <div class="info">
+        <p>Teléfono: +56 9 4046 2468</p>
+        <p>Email: studiografico.nm@gmail.com</p>
+        <p>Dirección: Av. Aeropuerto con playa Brava, 2888.</p>
+    </div>
+  </div>
+
+</div>
+
+</div>
+
+        <!-- Sección de rodapie (FOOTER) -->
+        <footer class="footer">
+            <div class="contenido_footer">
+                <div class="footer_text_contenido">
+
+            <img class="presentación__logo" src="assets/Sello Nicolás (PNG).png" alt="Logo_Drawniko">
+                        <div class="presentación__enlaces__iconos">
+                            <a href="https://www.linkedin.com/in/nicol%C3%A1s-mu%C3%B1oz-baci%C3%A1n-a11369237/">
+                                <img src="/img/icons/linkedin icono.png" alt="Linkedin icono" width="30" height="30">
+                            </a>
+                            <a href="https://www.instagram.com/drawniko3/">
+                                <img src="/img/icons/instagram.png" alt="Instagram icono" width="30" height="30">
+                            </a>
+                            <a href="https://github.com/Nicolas-Munoz-Bacian">
+                                <img src="/img/icons/logotipo-de-github.png" alt="Github icono" width="30" height="30">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <!-- Sección de derechos de autor (Copyright) -->
+                        <div class="derechos_de_autor_text">
+                <h1><p class="p_footer">©Drawniko. 2025, Iquique, Chile | Diseñado por DG Muñoz.</p></h1>
+            </div>
+        </footer>
+        
+        <script src="script.js"></script>
+
+        <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    // Detecta si es una pantalla táctil
+    const esTactil = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+    if (esTactil) {
+      // Selecciona todos los botones "Ver"
+      const botones = document.querySelectorAll('.btn_Ver');
+
+      botones.forEach(btn => {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault(); // Evita que el botón recargue o navegue
+          
+          // Encuentra el contenedor padre
+          const item = btn.closest('.categoría-item');
+          const menu = item.querySelector('.menú_vertical');
+
+          // Alterna visibilidad
+          const visible = menu.style.maxHeight && menu.style.maxHeight !== "0px";
+          if (visible) {
+            menu.style.maxHeight = "0";
+            menu.style.opacity = "0";
+          } else {
+            menu.style.maxHeight = "500px";
+            menu.style.opacity = "1";
+          }
+        });
+      });
+    }
+  });
+</script>
+
+</body>
+</html>

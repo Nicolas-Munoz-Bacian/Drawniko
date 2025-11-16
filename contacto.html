@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="¿Tienes un proyecto creativo o necesitas diseño gráfico profesional? Contacta a Drawniko, diseñador gráfico en Iquique especializado en branding, diseño web e ilustración.">
+    <title>Contacto | Drawniko – Diseñador Gráfico Profesional en Iquique</title>
+    <link rel="stylesheet" href="contacto.css">
+    <link rel="shortcut icon" href="/assets/Sello Nicolás (PNG).png" type="image/x-icon">
+    <link rel="canonical" href="https://www.drawniko.cl/contacto.html" />
+    <meta name="keywords" content="contacto diseñador gráfico, Drawniko, Nicolás Muñoz, diseño gráfico Iquique, diseño web, ilustración, branding, contactar diseñador, portafolio diseño, INACAP">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Drawniko – Estudio Gráfico",
+  "image": "https://www.drawniko.cl/assets/Sello%20Nicolás%20(PNG).png",
+  "url": "https://www.drawniko.cl",
+  "telephone": "+56 9 4046 2468",
+  "email": "studiografico.nm@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Iquique",
+    "addressRegion": "Tarapacá",
+    "addressCountry": "CL"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday","Tuesday","Wednesday","Thursday","Friday"
+    ],
+    "opens": "09:00",
+    "closes": "18:00"
+  }]
+}
+</script>
+</head>
+<!-- Menú -->
+<div class="header-container">
+    <h1 class="header-title">DRAWNIKO</h1>
+    <img class="presentation-logo" src="/assets/Sello Nicolás (PNG).png" alt="Logo personal">
+    
+    <nav class="menu">
+        <menu class="menu_contenido">
+            <ul class="ul_menu">
+                <a class="header__menú__link" href="index.html"><input class="btn" id="btn-inicio" type="button" value="INICIO"></input></a>
+                <a class="header__menú__link" href="historia.html"><input class="btn" id="btn-historia" type="button" value="HISTORIA"></input></a>
+                <a class="header__menú__link" href="portafolio.html"><input class="btn" id="btn-categorías" type="button" value="CATEGORÍAS"></input></a>
+                <a class="header__menú__link" href="contacto.html"><input class="btn active" id="btn-contacto" type="button" value="CONTACTO"></input></a>
+            </ul  class="ul_menu">
+        </menu>
+    </nav>
+</div>
+
+<body>
+    
+<!-- Sección de Contacto -->
+<div class="Contenido_central">
+    <div class="contenido-contacto">
+        <div class="info-contacto">
+            <form action="https://formsubmit.co/studiografico.nm@gmail.com" method="POST">
+                
+                <h1 class="Título_contacto">¿TIENES UNA CONSULTA O PROYECTO EN MENTE?</h1>
+
+                <input type="text" name="nombre" placeholder="Nombre" required class="campo">
+                
+                <input type="email" name="email" placeholder="Correo electrónico" required class="campo">
+                
+                <input type="text" name="asunto" placeholder="Asunto (opcional)" class="campo">
+
+                <textarea name="mensaje" placeholder="Escribe tu mensaje aquí..." required class="textarea2"></textarea>
+                
+                <!-- Seguridad y configuración -->
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_formsubmit_id" value="2fb721d85be2b6cd72fc382a73cdb817">
+                <input type="hidden" name="_next" value="https://tusitio.com/gracias.html">
+
+                <input class="contacto__boton_enviar" type="submit" id="btn-enviar" name="enviar" value="Enviar mensaje">
+            </form>
+        </div>
+    </div>
+</div>
+        <div class="Contenido_central_volver_arriba">
+            <button class="btn_volver_arriba" id="volver-arriba">Volver arriba</button>
+        </div>
+                    
+            <!-- Tu código Javascript -->
+<script>
+    const botonVolver = document.getElementById('volver-arriba');
+
+    botonVolver.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    const nombreInput = document.querySelector('input[name="nombre"]');
+    const form = document.querySelector('form');
+
+    form.addEventListener('submit', (event) => {
+        const nombre = nombreInput.value.trim();
+
+        if (nombre === '') {
+            alert('El campo Nombre no debe estar vacío.');
+            event.preventDefault();
+        } else if (nombre.length > 50) {
+            alert('El campo Nombre no debe tener más de 50 caracteres.');
+            event.preventDefault();
+        } else {
+            // Enviar el correo electrónico
+            emailjs.sendForm('service_id', 'template_id', form, 'user_id')
+                .then((response) => {
+                    console.log('SUCCESS!', response.status, response.text);
+                    alert('¡Mensaje enviado correctamente!');
+                    form.reset();
+                })
+                .catch((error) => {
+                    console.log('FAILED...', error);
+                    alert('Error al enviar el mensaje. Por favor, inténtelo de nuevo más tarde.');
+                });
+        }
+    });
+</script>
+
+<div class="Contenido_de_lado_Contacto">
+
+                <div class="presentacion__contenedor">
+                    <img class="presentacion__foto" src="/img/Mi foto.jpeg" alt="Foto de perfil">
+                </div>
+
+  <div class="Contacto">
+    <h2><strong class="Título-CONTACTO">CONTACTO</strong></h2>
+    <div class="info">
+        <p>Teléfono: +56 9 4046 2468</p>
+        <p>Email: studiografico.nm@gmail.com</p>
+        <p>Dirección: Av. Aeropuerto con playa Brava, 2888.</p>
+    </div>
+  </div>
+
+</div>
+
+</div>
+
+        <!-- Sección de rodapie (FOOTER) -->
+        <footer class="footer">
+            <div class="contenido_footer">
+                <div class="footer_text_contenido">
+
+            <img class="presentación__logo" src="assets/Sello Nicolás (PNG).png" alt="Logo_Drawniko">
+                        <div class="presentación__enlaces__iconos">
+                            <a href="https://www.linkedin.com/in/nicol%C3%A1s-mu%C3%B1oz-baci%C3%A1n-a11369237/">
+                                <img src="/img/icons/linkedin icono.png" alt="Linkedin icono" width="30" height="30">
+                            </a>
+                            <a href="https://www.instagram.com/drawniko3/">
+                                <img src="/img/icons/instagram.png" alt="Instagram icono" width="30" height="30">
+                            </a>
+                            <a href="https://github.com/Nicolas-Munoz-Bacian">
+                                <img src="/img/icons/logotipo-de-github.png" alt="Github icono" width="30" height="30">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <!-- Sección de derechos de autor (Copyright) -->
+                        <div class="derechos_de_autor_text">
+                <h1><p class="p_footer">©Drawniko. 2025, Iquique, Chile | Diseñado por DG Muñoz.</p></h1>
+            </div>
+        </footer>
+        
+        <script src="script.js"></script>
+</body>
+</html>

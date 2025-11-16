@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D</title>
+    <link rel="stylesheet" href="portafolio.css">
+    <link rel="shortcut icon" href="/assets/Sello Nicolás (PNG).png" type="image/x-icon">
+</head>
+<!-- Menú -->
+<div class="header-container">
+    <h1 class="header-title">DRAWNIKO</h1>
+    <img class="presentation-logo" src="/assets/Sello Nicolás (PNG).png" alt="Logo personal">
+    
+    <nav class="menu">
+        <menu class="menu_contenido">
+            <ul class="ul_menu">
+                <a class="header__menú__link" href="index.html"><input class="btn" id="btn-inicio" type="button" value="INICIO"></input></a>
+                <a class="header__menú__link" href="categorias.html"><input class="btn" id="btn-categorías" type="button" value="CATEGORÍAS"></input></a>
+                <a class="header__menú__link" href="contacto.html"><input class="btn" id="btn-contacto" type="button" value="CONTACTO"></input></a>
+            </ul  class="ul_menu">
+        </menu>
+    </nav>
+</div>
+
+<body>
+    
+    <div class="contenido_trabajo">
+        
+        <div class="contenedor_central">
+            <h1 class="nombre_del_trabajo">Timbre para IDEXP (Escuela de buceo).</h1>
+            <img class="imagen_del_trabajo" src="/img/trabajos/Logo idex en 3D (Bajo el agua).jpeg" alt="Idexp_3D">
+            <div class="parrafo_del_trabajo">
+                Timbre impreso en 3D para la escuela de natación y buceo IDEXP, ubicada en Iquique. Modelado originalmente en Cinema 4D,
+                 y tras varios días de ajustes fue probado en Simplify3D para ajustar medidas y volumen. El timbre no fue impreso como una sola pieza:
+                  primero se imprimió el bloque blanco, luego las letras negras y el logo rojo y blanco por separado,
+                   y finalmente se ensamblaron cuidadosamente antes de la entrega. Encargado en julio de 2021.
+            </div>
+            <h1 class="nombre_del_trabajo">Zapatitos de bebe.</h1>
+            <img class="imagen_del_trabajo" src="/img/trabajos/Zapatitos en impresión 3D.jpeg" alt="Zapatitos_3D">
+            <div class="parrafo_del_trabajo">
+                Una pareja me encargó el diseño de unos zapatitos de bebé para colocarlos sobre un pastel de bienvenida con motivo del nacimiento de su hija.
+                 El modelo fue impreso en 3D y el resultado es el que se muestra en la imagen. Encargado el 15 de diciembre de 2022.
+            </div>
+
+
+        </div>
+
+    </div>
+
+        <div class="Contenido_central_volver_arriba">
+            <button class="btn_volver_arriba" id="volver-arriba">Volver arriba</button>
+        </div>
+                    
+            <!-- Tu código Javascript -->
+<script>
+    const botonVolver = document.getElementById('volver-arriba');
+
+    botonVolver.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    const nombreInput = document.querySelector('input[name="nombre"]');
+    const form = document.querySelector('form');
+
+    form.addEventListener('submit', (event) => {
+        const nombre = nombreInput.value.trim();
+
+        if (nombre === '') {
+            alert('El campo Nombre no debe estar vacío.');
+            event.preventDefault();
+        } else if (nombre.length > 50) {
+            alert('El campo Nombre no debe tener más de 50 caracteres.');
+            event.preventDefault();
+        } else {
+            // Enviar el correo electrónico
+            emailjs.sendForm('service_id', 'template_id', form, 'user_id')
+                .then((response) => {
+                    console.log('SUCCESS!', response.status, response.text);
+                    alert('¡Mensaje enviado correctamente!');
+                    form.reset();
+                })
+                .catch((error) => {
+                    console.log('FAILED...', error);
+                    alert('Error al enviar el mensaje. Por favor, inténtelo de nuevo más tarde.');
+                });
+        }
+    });
+</script>
+
+<div class="Contenido_de_lado_Contacto">
+
+                <div class="presentacion__contenedor">
+                    <img class="presentacion__foto" src="/img/Mi foto.jpeg" alt="Foto de perfil">
+                </div>
+
+  <div class="Contacto">
+    <h1><strong class="Título-CONTACTO">CONTACTO</strong></h1>
+    <div class="info">
+        <p>Teléfono: +56 9 4046 2468</p>
+        <p>Email: studiografico.nm@gmail.com</p>
+        <p>Dirección: Av. Aeropuerto con playa Brava, 2888.</p>
+    </div>
+  </div>
+
+</div>
+
+</div>
+
+        <!-- Sección de rodapie (FOOTER) -->
+        <footer class="footer">
+            <div class="contenido_footer">
+                <div class="footer_text_contenido">
+
+            <img class="presentación__logo" src="assets/Sello Nicolás (PNG).png" alt="Logo">
+                        <div class="presentación__enlaces__iconos">
+                            <a href="https://www.linkedin.com/in/nicol%C3%A1s-mu%C3%B1oz-baci%C3%A1n-a11369237/">
+                                <img src="/img/icons/linkedin icono.png" alt="Linkedin icono" width="30" height="30">
+                            </a>
+                            <a href="https://www.instagram.com/drawniko3/">
+                                <img src="/img/icons/instagram.png" alt="Instagram icono" width="30" height="30">
+                            </a>
+                            <a href="https://github.com/Nicolas-Munoz-Bacian">
+                                <img src="/img/icons/logotipo-de-github.png" alt="Github icono" width="30" height="30">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <!-- Sección de derechos de autor (Copyright) -->
+                        <div class="derechos_de_autor_text">
+                <h1><p class="p_footer">©Drawniko. 2025, Iquique, Chile | Diseñado por DG Muñoz.</p></h1>
+            </div>
+        </footer>
+        
+        <script src="script.js"></script>
+
+        <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    // Detecta si es una pantalla táctil
+    const esTactil = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+    if (esTactil) {
+      // Selecciona todos los botones "Ver"
+      const botones = document.querySelectorAll('.btn_Ver');
+
+      botones.forEach(btn => {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault(); // Evita que el botón recargue o navegue
+          
+          // Encuentra el contenedor padre
+          const item = btn.closest('.categoría-item');
+          const menu = item.querySelector('.menú_vertical');
+
+          // Alterna visibilidad
+          const visible = menu.style.maxHeight && menu.style.maxHeight !== "0px";
+          if (visible) {
+            menu.style.maxHeight = "0";
+            menu.style.opacity = "0";
+          } else {
+            menu.style.maxHeight = "500px";
+            menu.style.opacity = "1";
+          }
+        });
+      });
+    }
+  });
+</script>
+
+</body>
+</html>
