@@ -1,4 +1,4 @@
-@import url('http://127.0.0.1:5501/index.css');
+@import url();
 
 :root{
     --color-primario:#ffff;
@@ -719,55 +719,382 @@ a{
 }
 
 
-/*------------------------------ RESPONSIVIDAD ---------------------------------*/
+/*==================================================
+    RESPONSIVIDAD GENERAL DE LOS TRABAJOS
+==================================================*/
 
-/* Responsivo: 3 columnas en pantallas grandes, 2 en medianas, 1 en móviles */
-@media (min-width: 900px) {
-  .categorías-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
+.contenido_trabajo {
+    width: 100%;
+    min-width: 0;
+    padding-inline: clamp(10px, 2vw, 25px);
 }
 
-@media (max-width: 899px) and (min-width: 600px) {
-  .categorías-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+.contenedor_central,
+.contenedor_central_mk {
+    min-width: 0;
 }
 
-@media (max-width: 599px) {
-  .categorías-grid {
-    grid-template-columns: 1fr;
-  }
+.nombre_del_trabajo {
+    max-width: 100%;
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    overflow-wrap: anywhere;
 }
 
-/*------------------------------  ---------------------------------*/
+.parrafo_del_trabajo {
+    font-size: clamp(0.9rem, 1.5vw, 1rem);
+    overflow-wrap: anywhere;
+}
+
+/* Mantener las proporciones originales */
+
+.imagen_del_trabajo,
+.imagen_lateral,
+.imagen_mk,
+.imagen_del_trabajo_idvisual,
+.contenido_trabajo .trabajo,
+.contenido_trabajo .Cevichetón {
+    height: auto;
+    object-fit: contain;
+    cursor: zoom-in;
+}
+
+/* Imágenes agrupadas */
+
+.imagenes_lado_a_lado,
+.imagenes_lado_a_lado_mk {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    width: 100%;
+    gap: clamp(10px, 2vw, 20px);
+}
+
+.imagenes_lado_a_lado > a,
+.imagenes_lado_a_lado_mk > a {
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+}
+
+/* Identidad visual */
 
 .cuadricula_id_visual {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
-  padding: 1rem;
-  max-width: 900px;
-  margin: 0 auto;
+    width: 100%;
+    max-width: 900px;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+
+    gap: clamp(12px, 2vw, 32px);
+    padding: clamp(8px, 2vw, 16px);
 }
 
 .cuadro_id_visual {
-  background-color: var(--color-primario);
-  border-radius: 20px;
-  padding: 1rem;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+    width: 100%;
+    min-width: 0;
 }
 
-.imagen_del_trabajo_idvisual {
-  width: 100%;
-  max-width: 100%;
-  border-radius: 12px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+/* Smartphones */
+
+@media (max-width: 600px) {
+
+    .contenido_trabajo {
+        margin: 1.5rem 0;
+    }
+
+    .contenedor_central,
+    .contenedor_central_mk {
+        padding: 0.5rem;
+        gap: 1rem;
+    }
+
+    .imagenes_lado_a_lado,
+    .imagenes_lado_a_lado_mk {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .imagen_lateral,
+    .imagen_mk {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .cuadricula_id_visual {
+        grid-template-columns: 1fr;
+    }
+
+    .parrafo_del_trabajo {
+        padding: 0.8rem;
+    }
 }
 
-/*------------------------------  ---------------------------------*/
+/*==================================================
+    DRAWNIKO - LIGHTBOX RESPONSIVO
+==================================================*/
+
+/* Imágenes interactivas */
+
+.imagen_del_trabajo,
+.imagen_lateral,
+.imagen_mk,
+.imagen_del_trabajo_idvisual,
+.contenido_trabajo .trabajo,
+.contenido_trabajo .Cevichetón {
+    cursor: zoom-in;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+/* Hover exclusivo para dispositivos con ratón */
+
+@media (hover: hover) and (pointer: fine) {
+
+    [data-lightbox-ready]:hover {
+        transform: scale(1.025);
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+    }
+}
+
+[data-lightbox-ready]:focus-visible {
+    outline: 3px solid #02def3;
+    outline-offset: 4px;
+}
+
+/* Ventana de ampliación */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    max-width: none;
+
+    height: 100vh;
+    height: 100dvh;
+    max-height: none;
+
+    border: none;
+    margin: 0;
+    padding: clamp(10px, 2vw, 30px);
+
+    background: rgba(0, 0, 0, 0.94);
+    color: white;
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.lightbox:not([open]) {
+    display: none;
+}
+
+.lightbox[open] {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    gap: clamp(8px, 1.5vh, 16px);
+}
+
+.lightbox::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(6px);
+}
+
+/* Barra superior */
+
+.lightbox__toolbar {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin: 0;
+}
+
+/* Botón de cierre */
+
+.lightbox__close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    margin: 0;
+    padding: 0;
+
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.lightbox__close:hover {
+    background: #02def3;
+    color: black;
+}
+
+/* Área disponible para la imagen */
+
+.lightbox__content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Imagen ampliada */
+
+.lightbox__image {
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: contain;
+    border-radius: clamp(5px, 1vw, 12px);
+
+    margin: 0;
+    cursor: zoom-out;
+
+    animation: lightbox-aparecer 0.25s ease;
+}
+
+/* Información inferior */
+
+.lightbox__footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    gap: 8px;
+    margin: 0;
+
+    max-height: 25dvh;
+    overflow-y: auto;
+}
+
+.lightbox__caption {
+    color: white;
+    font-family: var(--fuente-principal, Arial, sans-serif);
+    font-size: clamp(0.85rem, 1.5vw, 1.2rem);
+    text-align: center;
+    overflow-wrap: anywhere;
+
+    margin: 0;
+}
+
+/* Enlace para los proyectos web */
+
+.lightbox__link {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 44px;
+    padding: 8px 20px;
+
+    background: #02def3;
+    color: black;
+
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-decoration: none;
+    margin: 0;
+}
+
+.lightbox__link[hidden] {
+    display: none;
+}
+
+/* Bloquear desplazamiento de la página */
+
+body.lightbox-open {
+    overflow: hidden;
+}
+
+/* Animación */
+
+@keyframes lightbox-aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Smartphones verticales */
+
+@media (max-width: 600px) {
+
+    .lightbox {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .lightbox__image {
+        border-radius: 6px;
+    }
+}
+
+/* Smartphones horizontales */
+
+@media (max-height: 500px)
+       and (orientation: landscape) {
+
+    .lightbox {
+        padding: 6px 15px;
+        gap: 5px;
+    }
+
+    .lightbox__footer {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* Accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .lightbox__image {
+        animation: none;
+    }
+
+    [data-lightbox-ready] {
+        transition: none;
+    }
+
+    [data-lightbox-ready]:hover {
+        transform: none;
+    }
+}
+
+/*------------------------------ CONTENIDO GENERAL ---------------------------------*/
 
 .párrafo {
     display: flex;
