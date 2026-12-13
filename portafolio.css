@@ -634,7 +634,7 @@ a{
 
 .imagen_del_trabajo {
   width: 100%;
-  max-width: 500px;
+  max-width: 550px;
   border-radius: 12px;
   display: block;
   margin: 0 auto;
@@ -655,8 +655,9 @@ a{
 .imagenes_lado_a_lado {
   display: flex;
   justify-content: center;
+  max-width: 100%;
   align-items: center;
-  gap: 1rem; /* espacio entre imágenes */
+  gap: 1rem;
   margin-top: 1rem;
 }
 
@@ -1093,6 +1094,62 @@ a{
   display: block;
   width: 100%;
 }
+
+/* ================================
+   CONTENIDO PRINCIPAL (SECCIONES)
+   ================================ */
+
+.trabajo-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.trabajo-bloque-titulo {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  padding-bottom: 0.35rem;
+}
+
+.trabajo-bloque p {
+  line-height: 1.7;
+}
+
+/* ================================
+   GRID PARA HABILIDADES Y GALERÍA
+   ================================ */
+
+.trabajo-media-grid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+
+.trabajo-media-item {
+  background: rgba(5, 5, 15, 0.95);
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.trabajo-media-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+.trabajo-media-item figcaption {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
 
 /*------------------------------ NAVEGACIÓN INFERIOR ---------------------------------*/
 
